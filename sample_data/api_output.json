@@ -1,0 +1,57 @@
+{
+    "id": 1,
+    "url": "https://en.wikipedia.org/wiki/Alan_Turing",
+    "title": "Alan Turing",
+    "summary": "Alan Mathison Turing was a British mathematician, computer scientist, logician, cryptanalyst, philosopher, and theoretical biologist. He was highly influential in the development of theoretical computer science, providing a formalisation of the concepts of algorithm and computation with the Turing machine, which can be considered a model of a general-purpose computer.",
+    "key_entities": {
+        "people": [
+            "Alan Turing",
+            "Alonzo Church"
+        ],
+        "organizations": [
+            "University of Cambridge",
+            "Government Code and Cypher School"
+        ],
+        "locations": [
+            "United Kingdom",
+            "Bletchley Park"
+        ]
+    },
+    "sections": [
+        "Early life and education",
+        "Cryptanalysis of the Enigma",
+        "Early computers and the Turing test"
+    ],
+    "questions": [
+        {
+            "question": "Which machine is considered a model of a general-purpose computer?",
+            "options": [
+                "The Enigma Machine",
+                "The Turing Machine",
+                "The Analytical Engine",
+                "The Difference Engine"
+            ],
+            "answer": "The Turing Machine",
+            "difficulty": "easy",
+            "explanation": "Turing provided a formalisation of the concepts of algorithm and computation with the Turing machine."
+        },
+        {
+            "question": "Where did Turing work during the Second World War?",
+            "options": [
+                "University of Oxford",
+                "Bletchley Park",
+                "Harvard University",
+                "MIT"
+            ],
+            "answer": "Bletchley Park",
+            "difficulty": "medium",
+            "explanation": "During the Second World War, Turing worked for the Government Code and Cypher School (GC&CS) at Bletchley Park."
+        }
+    ],
+    "related_topics": [
+        "Enigma machine",
+        "Turing test",
+        "Computational biology"
+    ],
+    "created_at": "2024-05-20T10:00:00.000000"
+}
